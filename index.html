@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sayyad</title>
+<meta name="description" content="Projects and experiments by Sayyad.">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh;
+    background: radial-gradient(1200px 600px at 50% -10%, #1a1f2b 0%, #0b0d10 55%);
+    color: #e6e6e6;
+    font: 16px/1.6 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    display: flex; justify-content: center;
+  }
+  main { width: min(860px, 92vw); padding: 72px 0 48px; }
+  h1 { margin: 0 0 8px; font-size: 2.4rem; letter-spacing: .5px; }
+  .tagline { margin: 0 0 40px; color: #9aa4b2; }
+  .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+  .card {
+    display: block; padding: 20px; border-radius: 12px;
+    border: 1px solid #232a36; background: #10141b;
+    color: inherit; text-decoration: none;
+    transition: border-color .15s, transform .15s;
+  }
+  a.card:hover { border-color: #4b6bfb; transform: translateY(-2px); }
+  .card h2 { margin: 0 0 6px; font-size: 1.05rem; }
+  .card p { margin: 0; color: #9aa4b2; font-size: .92rem; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid #1c222c; color: #9aa4b2; font-size: .9rem; }
+  footer a { color: #7c93ff; text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Sayyad</h1>
+  <p class="tagline">Projects, experiments, and things I build.</p>
+
+  <section class="projects">
+    <a class="card" href="https://github.com/SayyadOfcl/SayyadBrain">
+      <h2>SayyadBrain</h2>
+      <p>A curated Obsidian vault where ideas are captured, refined, and connected.</p>
+    </a>
+    <div class="card">
+      <h2>Sayyad Jarvis</h2>
+      <p>A personal AI assistant with a custom HUD, voice control, and desktop automation.</p>
+    </div>
+    <div class="card">
+      <h2>Sayyad Anki</h2>
+      <p>A clean, clinical interface for Anki.</p>
+    </div>
+    <div class="card">
+      <h2>Dotfiles</h2>
+      <p>Hyprland desktop configuration, themes, and workflow experiments.</p>
+    </div>
+  </section>
+
+  <footer>
+    <a href="https://github.com/SayyadOfcl">GitHub</a> · <a href="./privacy.html">Privacy</a>
+  </footer>
+</main>
+</body>
+</html>
